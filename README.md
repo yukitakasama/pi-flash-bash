@@ -4,6 +4,8 @@
 
 `fl-bash`（可执行文件 `flash-sh.exe`）是一个用 Rust 写的、Windows 优先的轻量 Bash 兼容 Shell 解释器，内置 `sed` / `awk` / `grep` / `jq` / `diff` / `sort` / `find` / `xargs` 等常用工具，不依赖 Git Bash、WSL 或 MSYS2，启动快、体积小（单文件约 3 MB）。
 
+> 更多介绍见插件文案：[docs/introduction.md](docs/introduction.md)。
+
 ## 功能
 
 - **同名覆盖内置 `bash` 工具**：模型调用 `bash` 时，实际由 `flash-sh.exe -c <command>` 执行。
