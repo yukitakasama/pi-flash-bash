@@ -1,0 +1,36 @@
+{
+  "name": "pi-flash-bash",
+  "version": "0.1.0",
+  "description": "Use fl-bash (flash-sh), a Windows-first Bash-compatible Rust shell, as Pi's bash tool and user shell",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-extension",
+    "bash",
+    "shell",
+    "fl-bash",
+    "flash-sh"
+  ],
+  "files": [
+    "extensions/",
+    "vendor/",
+    "scripts/",
+    "README.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/flash-bash.js"
+    ]
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "update-binary": "node scripts/update-binary.mjs"
+  },
+  "engines": {
+    "node": ">=22.15"
+  }
+}

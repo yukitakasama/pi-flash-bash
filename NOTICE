@@ -1,0 +1,16 @@
+pi-flash-bash
+Copyright (c) 2026 yukitakasama
+Licensed under the MIT License (see LICENSE).
+
+This package redistributes the following unmodified third-party component:
+
+  vendor/win32-x64/flash-sh.exe
+  from fl-bash (flash-sh) v1.2.0
+  https://github.com/LarryE135/fl-bash
+  Copyright (c) 2026 LarryE135
+  MIT License
+
+The upstream LICENSE, NOTICE, SECURITY.md, THIRD_PARTY_LICENSES.md, and
+THIRD_PARTY_LICENSE_TEXTS.txt files are kept unmodified under vendor/win32-x64/.
+The binary checksum is pinned in extensions/flash-bash.js and verified at
+runtime before execution.
