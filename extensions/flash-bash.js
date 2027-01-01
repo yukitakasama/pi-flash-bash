@@ -16,9 +16,9 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { createBashTool, getAgentDir } from "@earendil-works/pi-coding-agent";
 
-/** Pinned SHA-256 of the vendored flash-sh.exe (upstream fl-bash v1.2.0). */
-const EXPECTED_SHA256 = "7270d59999a28419e7947faec49a18443fecec46701a17a3fd3d67a4d4155b5a";
-const UPSTREAM_VERSION = "1.2.0";
+/** Pinned SHA-256 of the vendored flash-sh.exe (upstream fl-bash v1.2.9). */
+const EXPECTED_SHA256 = "caea9e9248fad499dcbba90d884fb0288324a12b4d48dcb231ec5bd81a12ad82";
+const UPSTREAM_VERSION = "1.2.9";
 
 const PACKAGE_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const BUNDLED_BINARY = path.join(PACKAGE_ROOT, "vendor", "win32-x64", "flash-sh.exe");

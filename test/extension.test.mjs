@@ -65,7 +65,7 @@ async function loadExtension() {
 test("bundled binary verifies and is copied to a read-only cache", { skip }, async () => {
   const info = await getFlashBashInfo();
   assert.equal(info.source, "bundled");
-  assert.equal(info.upstreamVersion, "1.2.0");
+  assert.equal(info.upstreamVersion, "1.2.9");
   assert.ok(path.isAbsolute(info.executable));
   const infoStat = await stat(info.executable);
   assert.equal(infoStat.isFile(), true);

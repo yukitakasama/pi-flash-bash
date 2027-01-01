@@ -2,7 +2,7 @@
 
 一个 [Pi](https://github.com/earendil-works/pi) 扩展插件：把 Pi 的 `bash` 工具和 `!` / `!!` 交互命令替换为 [fl-bash / flash-sh](https://github.com/LarryE135/fl-bash)。
 
-`fl-bash`（可执行文件 `flash-sh.exe`）是一个用 Rust 写的、Windows 优先的轻量 Bash 兼容 Shell 解释器，内置 `sed` / `awk` / `grep` / `jq` / `diff` / `sort` / `find` / `xargs` 等常用工具，不依赖 Git Bash、WSL 或 MSYS2，启动快、体积小（单文件约 3 MB）。
+`fl-bash`（可执行文件 `flash-sh.exe`）是一个用 Rust 写的、Windows 优先的轻量 Bash 兼容 Shell 解释器，内置 `sed` / `awk` / `grep` / `jq` / `diff` / `sort` / `find` / `xargs` 等常用工具，不依赖 Git Bash、WSL 或 MSYS2，启动快、体积小（单文件约 3.5 MB）。
 
 > 更多介绍见插件文案：[docs/introduction.md](docs/introduction.md)。
 
@@ -17,7 +17,7 @@
 
 ## 支持平台
 
-- 随包二进制：**Windows x64**（来自上游 fl-bash v1.2.0）。
+- 随包二进制：**Windows x64**（来自上游 fl-bash v1.2.9）。
 - 其他平台（Linux / macOS）：可自行从上游源码构建 `flash-sh`，再通过环境变量 `PI_FLASH_SH_PATH` 指定二进制路径。未设置且平台不受支持时，插件会保留 Pi 内置 `bash` 并给出提示。
 
 > 不替换 `powershell` 工具。`flash-sh` **不是沙箱**，命令以当前用户权限执行，安全边界与 Pi 内置 `bash` 相同。
@@ -69,7 +69,7 @@ pi -e git:github.com/yukitakasama/pi-flash-bash
 - 上游 `fl-bash` 更新后，可用维护脚本同步二进制、许可证文件并更新固定校验值：
 
   ```bash
-  npm run update-binary -- v1.2.0
+  npm run update-binary -- v1.2.9
   ```
 
 ## 开发与测试
@@ -90,4 +90,4 @@ pi -e ./extensions/flash-bash.js
 ## 许可证与上游声明
 
 - 本插件代码：MIT License，见 [LICENSE](LICENSE)。
-- 随包分发的 `vendor/win32-x64/flash-sh.exe` 来自 [LarryE135/fl-bash](https://github.com/LarryE135/fl-bash) v1.2.0，未修改，遵循 MIT License。上游 `LICENSE`、`NOTICE`、`SECURITY.md`、`THIRD_PARTY_LICENSES.md`、`THIRD_PARTY_LICENSE_TEXTS.txt` 原样保留在 `vendor/win32-x64/`，详见 [NOTICE](NOTICE)。
+- 随包分发的 `vendor/win32-x64/flash-sh.exe` 来自 [LarryE135/fl-bash](https://github.com/LarryE135/fl-bash) v1.2.9，未修改，遵循 MIT License。上游 `LICENSE`、`NOTICE`、`SECURITY.md`、`THIRD_PARTY_LICENSES.md`、`THIRD_PARTY_LICENSE_TEXTS.txt` 原样保留在 `vendor/win32-x64/`，详见 [NOTICE](NOTICE)。
